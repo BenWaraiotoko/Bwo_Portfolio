@@ -18,23 +18,16 @@ log "--- sync started ---"
 # Added 2026-12-01 after a near-miss: 5 weekly security audits (real 10.10.x
 # IPs, open HIGH findings), one model benchmark and one personal sale listing
 # were sitting on `publish: true` and one sync away from the public site.
-# If any file in these trees says publish: true, nothing is deployed at all.
+# Frontmatter only — a note may quote `publish: true` in its body without
+# being publishable itself (that false positive blocked a deploy at 16:09).
 # ---------------------------------------------------------------------------
-PRIVATE_AREAS=(
-    "$VAULT/3-Resources/HomeLab/Rapports"
-    "$VAULT/3-Resources/HomeLab/Hermes"
-    "$VAULT/2-Areas"
-)
-LEAKS=""
-for area in "${PRIVATE_AREAS[@]}"; do
-    [ -d "$area" ] || continue
-    hit=$(grep -rl --include="*.md" -E "^publish:[[:space:]]*true" "$area" 2>/dev/null)
-    [ -n "$hit" ] && LEAKS="${LEAKS}${hit}"$'\n'
-done
-if [ -n "$LEAKS" ]; then
-    log "GUARD ABORT: publish:true found in a private vault area — nothing synced, built or pushed:"
-    printf '%s' "$LEAKS" | sed '/^$/d' | while IFS= read -r f; do log "   $f"; done
-    log "Fix: set publish: false on those files, or move them out of the private trees."
+GUARD_OUT=$(python3 scripts/guard-private-vault.py "$VAULT")
+GUARD_RC=$?
+if [ "$GUARD_RC" -ne 0 ]; then
+    printf '%s\n' "$GUARD_OUT" | while IFS= read -r line; do
+        [ -n "$line" ] && log "$line"
+    done
+    log "GUARD exit $GUARD_RC — deploy aborted."
     exit 1
 fi
 
