@@ -2,7 +2,7 @@
 # Auto-sync Obsidian vault → Quartz → Cloudflare Pages
 # Run via launchd every 15 min. Only builds and deploys if content changed.
 
-PORTFOLIO_DIR="${PORTFOLIO_DIR:-/Users/benwaraiotoko/Documents/GitHub/Bwo_Portfolio}"
+PORTFOLIO_DIR="${PORTFOLIO_DIR:-/Users/benwaraiotoko/Projects/Bwo_Portfolio}"
 VAULT="${VAULT:-$HOME/Documents/Obsidian/bwo-second-brain}"
 LOG="$HOME/Library/Logs/portfolio-sync.log"
 
