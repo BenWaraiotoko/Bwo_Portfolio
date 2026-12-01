@@ -60,10 +60,10 @@ if [ -n "$GUARD_HITS" ]; then
 fi
 
 # Sync vault → content/
-python3 scripts/sync-obsidian.py >> "$LOG" 2>&1
+/usr/bin/python3 scripts/sync-obsidian.py >> "$LOG" 2>&1
 
 # Regenerate homepage "Latest" section (between auto markers in content/index.md)
-python3 scripts/update-latest.py >> "$LOG" 2>&1
+/usr/bin/python3 scripts/update-latest.py >> "$LOG" 2>&1
 
 # ---------------------------------------------------------------------------
 # GUARD 2 — no real internal IP may reach the built site.
