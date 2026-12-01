@@ -18,16 +18,44 @@ log "--- sync started ---"
 # Added 2026-12-01 after a near-miss: 5 weekly security audits (real 10.10.x
 # IPs, open HIGH findings), one model benchmark and one personal sale listing
 # were sitting on `publish: true` and one sync away from the public site.
-# Frontmatter only — a note may quote `publish: true` in its body without
-# being publishable itself (that false positive blocked a deploy at 16:09).
+#
+# Two constraints learned the hard way, do not "simplify" them:
+#  - Frontmatter only. A note may *quote* `publish: true` in its body without
+#    being publishable itself (2-Areas/Perso/Portfolio.md documents the
+#    convention, and a body-wide grep blocked a deploy at 16:09).
+#  - Pure bash file reads, no helper binary. Under launchd, spawning python3
+#    makes macOS raise a Documents-folder TCC prompt that no agent can display:
+#    the job then sleeps forever with zero CPU (observed 16:10,
+#    AUTHREQ_PROMPTING on python3.15). `find` and the `read` builtin run as
+#    children of /bin/bash, the binary that actually holds the FDA grant.
 # ---------------------------------------------------------------------------
-GUARD_OUT=$(python3 scripts/guard-private-vault.py "$VAULT")
-GUARD_RC=$?
-if [ "$GUARD_RC" -ne 0 ]; then
-    printf '%s\n' "$GUARD_OUT" | while IFS= read -r line; do
-        [ -n "$line" ] && log "$line"
-    done
-    log "GUARD exit $GUARD_RC — deploy aborted."
+is_publishable() {  # $1 = file; returns 0 if its frontmatter says publish: true
+    local line fm=0
+    while IFS= read -r line || [ -n "$line" ]; do
+        if [ "$line" = "---" ]; then
+            fm=$((fm + 1))
+            [ "$fm" -ge 2 ] && return 1
+            continue
+        fi
+        [ "$fm" -eq 1 ] || continue
+        [[ "$line" =~ ^publish:[[:space:]]*true[[:space:]]*$ ]] && return 0
+    done < "$1"
+    return 1
+}
+
+GUARD_HITS=""
+while IFS= read -r f; do
+    is_publishable "$f" && GUARD_HITS="${GUARD_HITS}${f}"$'\n'
+done < <(find "$VAULT/3-Resources/HomeLab/Rapports" \
+              "$VAULT/3-Resources/HomeLab/Hermes" \
+              "$VAULT/2-Areas" -type f -name '*.md' 2>/dev/null)
+
+if [ -n "$GUARD_HITS" ]; then
+    while IFS= read -r line; do
+        [ -n "$line" ] && log "   $line"
+    done <<< "$GUARD_HITS"
+    log "GUARD ABORT: publish:true in the frontmatter of a private vault note — nothing synced, built or pushed."
+    log "Fix: set publish: false on those files, or move them out of the private trees."
     exit 1
 fi
 
