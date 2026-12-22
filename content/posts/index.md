@@ -33,3 +33,8 @@ Technical writing, tutorials, and homelab war stories. Everything here is stuff 
 ## Enterprise & Virtualization
 
 - [[vsphere-network-audit-powercli|vSphere Network Audit with PowerCLI]] — auditing VMware networking at scale
+
+## Datacenter & Inventory
+
+- [[a-reconciler-that-defaults-to-dry-run|My Inventory Tool Has Never Written a Single Object]] — fifteen sources, zero writes, on purpose — the series opener
+- [[reconciliation-was-supposed-to-be-easy|Reconciliation Was Supposed to Be the Easy Part]] — seven systems describe the same servers, none of them agree on what a server is
