@@ -18,6 +18,7 @@ Technical writing, tutorials, and homelab war stories. Everything here is stuff 
 
 - [[running-11-ai-models-locally-on-a-mac-mini|Running 11 AI Models Locally on a Mac Mini]] — cloud APIs are great until you see the bill
 - [[immich-vs-photoprism-why-i-picked-the-one-that-broke-on-me|Immich vs PhotoPrism]] — why I picked the one that broke on me
+- [[llamameter-pebble-time-2|LlamaMeter]] — Ollama Cloud quotas on the wrist of a resurrected Pebble Time 2, written in C
 
 ## Learning
 

@@ -10,11 +10,11 @@ publish: true
 ## Latest
 
 <!-- latest:auto-begin -->
+- [[llamameter-pebble-time-2|LlamaMeter: I Shipped a Watch App for a Watch That Died in 2016]] — Ollama Cloud quotas on the wrist of a Pebble Time 2 — the watch Pebble cancelled in 2016 and builds again… *(Dec 23, 2026)*
 - [[reconciliation-was-supposed-to-be-easy|Reconciliation Was Supposed to Be the Easy Part]] — Seven systems describe the same servers. *(Dec 22, 2026)*
 - [[ryoku-ate-my-password|Ryoku Ate My Password — Twice]] — Two installs of a three-day-old distro, two lockouts with the password I set myself. *(Oct 30, 2026)*
 - [[minio-pulled-its-docker-images|MinIO Nuked Its Docker Images — Here's What I Replaced Mine With]] — My backup stack died on a single docker pull. *(Oct 18, 2026)*
 - [[leaving-omarchy|No Thanks, Omarchy — Why I Switched Distros Over Values]] — I read Korben's post, then I read the source. *(Oct 17, 2026)*
-- [[mac-autosetup-v2|One Command, 92 Packages: My Mac Setup Script Grew Up]] — Nine months later, my one-command Mac setup got a V2 — fewer apps, better tools, and a Brewfile that finally… *(Oct 16, 2026)*
 <!-- latest:auto-end -->
 
 ---
