@@ -34,7 +34,7 @@ Three screens, on Up and Down. Select refreshes, and opening the app does too.
 
 | Quotas | Requests | Models |
 |--------|----------|--------|
-| ![Quotas screen](/images/posts/llamameter-pebble-time-2/quotas.webp) | ![Requests per day](/images/posts/llamameter-pebble-time-2/requetes.webp) | ![Model share](/images/posts/llamameter-pebble-time-2/modeles.webp) |
+| ![Quotas screen](/posts/assets/quotas.webp) | ![Requests per day](/posts/assets/requetes.webp) | ![Model share](/posts/assets/modeles.webp) |
 
 Offline, the last reading stays on screen with its timestamp — the watch tells you what it last knew, and when. The app is in English or French, following the watch or the phone, with a setting to force one.
 
