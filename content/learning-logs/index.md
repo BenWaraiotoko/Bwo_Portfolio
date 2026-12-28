@@ -3,7 +3,7 @@ title: "Learning Logs"
 publish: true
 ---
 
-Documenting my journey through data engineering — the struggles, the breakthroughs, and the projects along the way.
+Documenting my learning journey — the struggles, the breakthroughs, and the projects along the way.
 
 ---
 

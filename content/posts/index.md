@@ -19,7 +19,7 @@ Technical writing, tutorials, and homelab war stories. Everything here is stuff 
 - [[running-11-ai-models-locally-on-a-mac-mini|Running 11 AI Models Locally on a Mac Mini]] — cloud APIs are great until you see the bill
 - [[immich-vs-photoprism-why-i-picked-the-one-that-broke-on-me|Immich vs PhotoPrism]] — why I picked the one that broke on me
 
-## Data Engineering & Learning
+## Learning
 
 - [[why-data-engineer|Why I'm Learning Data Engineering]] — broadcast infrastructure is basically ETL
 - [[python-oop-bakery-analogy|Python OOP — Bakery Analogy]] — learning object-oriented programming through bread

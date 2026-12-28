@@ -10,8 +10,6 @@ lightgallery: true
 
 So here's the thing — I spent over a decade making extreme sports documentaries and supervising post-production, then somehow ended up running live broadcast infrastructure in Monaco.
 
-And now I'm learning data engineering.
-
 Makes total sense, right?
 
 ## What I Actually Do
@@ -20,25 +18,22 @@ I keep linear television on the air. Live encoding pipelines, distributed broadc
 
 Before that: 10+ years of cameras, deadlines, and the controlled chaos of TV production.
 
-Turns out, broadcast infrastructure is basically ETL in disguise. You're moving data (video streams, metadata, logs), automating workflows (transcoding, archiving, monitoring), and solving for scale — because live TV doesn't buffer. 🤷‍♂️
+Basically: moving data (video streams, metadata, logs), automating workflows (transcoding, archiving, monitoring), and solving for scale — because live TV doesn't buffer. 🤷‍♂️
 
 Nobody tells you that when you're carrying a camera up a mountain.
 
-## Why Data Engineering
+## How I Work
 
-I've been doing the *concepts* for years without the vocabulary.
-
-So now I'm formalizing it: Python, SQL, proper data engineering practices. Same problems I've always solved, but with better tools and a clearer mental model of what's actually happening under the hood.
+I've been running infrastructure for years — broadcast pipelines at work, a growing homelab at home. The moment I caught myself typing the same command twice, the scripts took over. Now it's Ansible, Docker, IaC: same problems I've always solved, but with better tools and a clear mental model of what's actually happening under the hood.
 
 Plus, honestly? It's just fun to finally understand the *why* instead of just keeping things running.
 
 ## The Stack
 
-**Learning right now:**
-- Python (fundamentals → pandas → automation)
-- SQL (queries, optimization, data modeling)
-- Git (yes, properly — not just `git push --force` and pray)
-- Data pipelines (cleaning, wrangling, ETL)
+**Current obsessions:**
+- Ansible (18 roles and counting — the homelab rebuilds itself)
+- Monitoring (Prometheus + Grafana, because "it usually works" isn't a metric)
+- Local AI (Ollama on a Mac Mini, mostly to justify the hardware)
 
 **Already in the toolkit:**
 - VMware/vSphere infrastructure

@@ -3,7 +3,7 @@ title: "Ben Warai Otoko"
 publish: true
 ---
 
-**Broadcast infrastructure technician in Monaco, building my way toward data engineering.** I work on live encoding pipelines and distributed broadcast infrastructure — basically ETL in disguise. This is where I document what I learn, break, and fix.
+**Broadcast infrastructure technician in Monaco.** I work on live encoding pipelines, network architecture, and virtualization — keeping signals on air and servers awake. I also tinker with local AI and self-hosted infrastructure. This is where I document what I learn, break, and fix.
 
 ---
 
@@ -22,7 +22,7 @@ publish: true
 ## Explore
 
 - **[[posts/index|Blog]]** — Tutorials, deep-dives, and homelab war stories
-- **[[learning-logs/index|Learning Logs]]** — My data engineering learning journey
+- **[[learning-logs/index|Learning Logs]]** — My learning journey, one project at a time
 - **[[projects/index|Projects]]** — Hands-on builds and automation
 - **[[second-brain/index|Second Brain]]** — Cheatsheets, references, and knowledge base
 
