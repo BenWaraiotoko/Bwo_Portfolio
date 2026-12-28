@@ -1,6 +1,6 @@
 ---
 title: "LlamaMeter: I Shipped a Watch App for a Watch That Died in 2016"
-date: 2026-12-23
+date: 2026-12-28
 publish: true
 category: posts
 tags:
